@@ -1,0 +1,317 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Target HVAC | HVAC Services in Toledo, OH</title>
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+line-height: 1.6;
+color: #333;
+background-color: #ffffff;
+}
+.container {
+max-width: 1200px;
+margin: 0 auto;
+padding: 0 20px;
+}
+header {
+background-color: #ffffff;
+padding: 20px 0;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+position: sticky;
+top: 0;
+z-index: 100;
+}
+.header-content {
+display: flex;
+justify-content: space-between;
+align-items: center;
+flex-wrap: wrap;
+gap: 15px;
+}
+.business-name {
+font-size: 24px;
+font-weight: 700;
+color: #1e40af;
+}
+.phone-link {
+font-size: 20px;
+font-weight: 600;
+color: #1e40af;
+text-decoration: none;
+padding: 10px 20px;
+border: 2px solid #1e40af;
+border-radius: 5px;
+transition: all 0.3s;
+}
+.phone-link:hover {
+background-color: #1e40af;
+color: #ffffff;
+}
+.hero {
+background-image: url('https://source.unsplash.com/1600x900/?hvac,air-conditioning');
+background-size: cover;
+background-position: center;
+padding: 120px 0;
+text-align: center;
+position: relative;
+}
+.hero::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+right: 0;
+bottom: 0;
+background-color: rgba(30, 64, 175, 0.7);
+}
+.hero-content {
+position: relative;
+z-index: 1;
+color: #ffffff;
+}
+.hero h1 {
+font-size: 48px;
+margin-bottom: 20px;
+font-weight: 700;
+}
+.hero p {
+font-size: 24px;
+margin-bottom: 30px;
+}
+.cta-button {
+display: inline-block;
+background-color: #ffffff;
+color: #1e40af;
+padding: 18px 40px;
+font-size: 20px;
+font-weight: 700;
+text-decoration: none;
+border-radius: 5px;
+transition: all 0.3s;
+}
+.cta-button:hover {
+background-color: #f3f4f6;
+transform: translateY(-2px);
+box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+.section {
+padding: 80px 0;
+}
+.section-title {
+font-size: 36px;
+text-align: center;
+margin-bottom: 50px;
+color: #1e40af;
+font-weight: 700;
+}
+.services-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 30px;
+}
+.service-card {
+background-color: #f9fafb;
+padding: 30px;
+border-radius: 8px;
+text-align: center;
+border: 2px solid #e5e7eb;
+transition: all 0.3s;
+}
+.service-card:hover {
+border-color: #1e40af;
+box-shadow: 0 4px 12px rgba(30, 64, 175, 0.1);
+}
+.service-card h3 {
+font-size: 24px;
+color: #1e40af;
+margin-bottom: 15px;
+}
+.why-choose {
+background-color: #f3f4f6;
+}
+.benefits-list {
+max-width: 800px;
+margin: 0 auto;
+}
+.benefit-item {
+background-color: #ffffff;
+padding: 25px;
+margin-bottom: 20px;
+border-left: 4px solid #1e40af;
+font-size: 18px;
+color: #4b5563;
+}
+.service-area {
+text-align: center;
+}
+.service-area p {
+font-size: 20px;
+color: #4b5563;
+max-width: 700px;
+margin: 0 auto;
+}
+.image-section {
+text-align: center;
+background-color: #f9fafb;
+}
+.image-section img {
+max-width: 100%;
+height: auto;
+border-radius: 8px;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.contact {
+background-color: #1e40af;
+color: #ffffff;
+text-align: center;
+}
+.contact .section-title {
+color: #ffffff;
+}
+.contact-info {
+font-size: 20px;
+margin-bottom: 15px;
+}
+.contact-phone {
+font-size: 32px;
+font-weight: 700;
+color: #ffffff;
+text-decoration: none;
+display: inline-block;
+margin: 20px 0;
+padding: 15px 30px;
+border: 2px solid #ffffff;
+border-radius: 5px;
+transition: all 0.3s;
+}
+.contact-phone:hover {
+background-color: #ffffff;
+color: #1e40af;
+}
+footer {
+background-color: #374151;
+color: #ffffff;
+padding: 30px 0;
+text-align: center;
+}
+.footer-content p {
+margin-bottom: 10px;
+font-size: 16px;
+}
+.footer-phone {
+color: #ffffff;
+text-decoration: none;
+font-weight: 600;
+}
+.footer-phone:hover {
+text-decoration: underline;
+}
+@media (max-width: 768px) {
+.hero h1 {
+font-size: 32px;
+}
+.hero p {
+font-size: 18px;
+}
+.section-title {
+font-size: 28px;
+}
+.business-name {
+font-size: 20px;
+}
+.phone-link {
+font-size: 16px;
+padding: 8px 16px;
+}
+.services-grid {
+grid-template-columns: 1fr;
+}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container">
+<div class="header-content">
+<div class="business-name">Target HVAC</div>
+<a href="tel:14197250069" class="phone-link">(419) 725-0069</a>
+</div>
+</div>
+</header>
+<section class="hero">
+<div class="container">
+<div class="hero-content">
+<h1>Expert HVAC Services in Toledo, OH</h1>
+<p>Dependable Heating and Cooling Solutions for Your Home</p>
+<a href="tel:14197250069" class="cta-button">Call Now</a>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<h2 class="section-title">Our Services</h2>
+<div class="services-grid">
+<div class="service-card">
+<h3>Air Conditioning Installation</h3>
+</div>
+<div class="service-card">
+<h3>AC Repair</h3>
+</div>
+<div class="service-card">
+<h3>Heating System Services</h3>
+</div>
+<div class="service-card">
+<h3>HVAC Maintenance</h3>
+</div>
+</div>
+</div>
+</section>
+<section class="section why-choose">
+<div class="container">
+<h2 class="section-title">Why Choose Us</h2>
+<div class="benefits-list">
+<div class="benefit-item">Reliable and professional service</div>
+<div class="benefit-item">Clear communication and transparent pricing</div>
+<div class="benefit-item">Local service focused on customer satisfaction</div>
+</div>
+</div>
+</section>
+<section class="section service-area">
+<div class="container">
+<h2 class="section-title">Service Area</h2>
+<p>Proudly serving Toledo, OH and surrounding areas</p>
+</div>
+</section>
+<section class="section image-section">
+<div class="container">
+<img src="https://source.unsplash.com/800x600/?hvac-technician" alt="HVAC Technician">
+</div>
+</section>
+<section class="section contact">
+<div class="container">
+<h2 class="section-title">Contact Us</h2>
+<div class="contact-info">Target HVAC</div>
+<a href="tel:14197250069" class="contact-phone">(419) 725-0069</a>
+<div class="contact-info">Toledo, OH</div>
+</div>
+</section>
+<footer>
+<div class="container">
+<div class="footer-content">
+<p>Target HVAC</p>
+<p>Toledo, OH</p>
+<p><a href="tel:14197250069" class="footer-phone">(419) 725-0069</a></p>
+</div>
+</div>
+</footer>
+</body>
+</html>
